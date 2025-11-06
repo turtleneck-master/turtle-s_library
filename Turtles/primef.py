@@ -22,14 +22,14 @@ def rsa(m:bytes, pb:int = 1024, qb:int = 1024, e:int = 65537):
 
 def rsa_dec(c:int, d:int, n:int):
     """
-    inpit(c, d, n)
+    input(c, d, n)
     return m
     """
     return long_to_bytes(pow(c, d, n)).decode()
 
 def Schmidt_Samoa(m:bytes, pb:int = 1024, qb:int = 1024):
     """
-    inpit(m, p, q)
+    input(m, p, q)
     return p, q, n, c, d
     """
     p, q = getPrime(pb), getPrime(qb)
@@ -44,7 +44,7 @@ def Schmidt_Samoa(m:bytes, pb:int = 1024, qb:int = 1024):
 
 def Schmidt_Samoa_dec(c:int, d:int, p:int, q:int):
     """
-    inpit(c, d, p, q)
+    input(c, d, p, q)
     return m
     """
     return long_to_bytes(pow(c, d, p * q)).decode()
